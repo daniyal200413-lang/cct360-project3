@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Off the Glass</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="calm">
+    <div id="wrap">
+      <div id="top">
+        <p id="score">Serve</p>
+        <p id="hint">Tap the ball to serve.</p>
+      </div>
+
+      <canvas id="court" width="800" height="440"></canvas>
+
+      <p id="message">Off the Glass</p>
+      <p id="stats"></p>
+
+      <button id="soundBtn">Sound: on</button>
+
+      <p id="credit">
+        Made by Daniyal Khan for CCT360. Sounds: Interface Sounds by Kenney
+        (kenney.nl), Creative Commons Zero.
+      </p>
+    </div>
+
+    <audio id="bounceSound">
+      <source src="audio/bounce.wav" type="audio/wav" />
+    </audio>
+    <audio id="hitSound">
+      <source src="audio/hit.wav" type="audio/wav" />
+    </audio>
+    <audio id="faultSound">
+      <source src="audio/fault.wav" type="audio/wav" />
+    </audio>
+    <audio id="pointSound">
+      <source src="audio/point.wav" type="audio/wav" />
+    </audio>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

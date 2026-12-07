@@ -1,0 +1,95 @@
+/* Off the Glass */
+
+body {
+  margin: 0;
+  color: #f4efe1;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 1.5s;
+}
+
+/* The page colour shows how much the player is rushing */
+.calm {
+  background-color: #0b1a2e;
+}
+
+.warm {
+  background-color: #3b1a40;
+}
+
+.hot {
+  background-color: #5e1515;
+}
+
+#wrap {
+  width: 90%;
+  margin-left: 5%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+#top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#score {
+  margin: 0;
+  font-size: 64px;
+  font-weight: bold;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.pop {
+  transform: rotate(-6deg);
+  color: #d9f23c;
+}
+
+#hint {
+  margin: 0 0 0 20px;
+  font-size: 16px;
+}
+
+#soundBtn {
+  margin-top: 20px;
+  padding: 8px 14px;
+  border: 2px solid #d9f23c;
+  border-radius: 4px;
+  background-color: #d9f23c;
+  color: #0b1a2e;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#court {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 6px;
+  transition: transform 0.15s;
+}
+
+#message {
+  height: 120px;
+  margin: 25px 0 10px 0;
+  font-size: 48px;
+  font-weight: bold;
+  transition: color 0.6s;
+}
+
+.ready {
+  color: #d9f23c;
+}
+
+#stats {
+  margin: 0;
+  font-size: 16px;
+}
+
+#credit {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #9fb3c8;
+}
